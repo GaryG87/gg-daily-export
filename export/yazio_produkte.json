@@ -9155,5 +9155,36 @@
    "gesaettigte_fettsaeuren_g": 0.017,
    "zucker_g": 0.022
   }
+ },
+ "6b242756-347a-4b96-89f1-6546518e1716": {
+  "name": "MSM",
+  "hersteller": "Vitamoment",
+  "kategorie": "nutritionalsupplements",
+  "cache_version": 3,
+  "je_gramm": {
+   "energie_kcal": 0.0,
+   "kohlenhydrate_g": 0.0,
+   "ballaststoffe_g": 0.0,
+   "fett_g": 0.0,
+   "protein_g": 0.0,
+   "salz_g": 0.0,
+   "gesaettigte_fettsaeuren_g": 0.0,
+   "zucker_g": 0.0
+  }
+ },
+ "c5020966-96b0-4a0b-9962-aa03750a00bf": {
+  "name": "Partymix à la TAGO",
+  "hersteller": "TagoNuts",
+  "kategorie": "seeds",
+  "cache_version": 3,
+  "je_gramm": {
+   "energie_kcal": 4.99,
+   "kohlenhydrate_g": 0.4193,
+   "fett_g": 0.289,
+   "protein_g": 0.1333,
+   "salz_g": 0.0145,
+   "gesaettigte_fettsaeuren_g": 0.054,
+   "zucker_g": 0.0953
+  }
  }
 }
