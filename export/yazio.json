@@ -1,6 +1,6 @@
 {
  "version": "yazio_export v1.3",
- "erzeugt_utc": "2026-12-16T01:06:07+00:00",
+ "erzeugt_utc": "2026-12-16T15:56:37+00:00",
  "status": "ok",
  "fehler": null,
  "traceback": null,
@@ -102513,5 +102513,5 @@
   "tage_mit_eintraegen": 180,
   "produkte_zwischengespeichert": 395
  },
- "laufzeit_sek": 13
+ "laufzeit_sek": 12
 }
