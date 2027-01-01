@@ -1,14 +1,14 @@
 {
  "version": "garmin_export v1.3",
- "erzeugt_utc": "2026-12-31T13:00:53+00:00",
+ "erzeugt_utc": "2027-01-01T13:36:08+00:00",
  "status": "ok",
  "fehler": null,
  "traceback": null,
  "hinweise": [],
  "api_calls": 50,
  "zeitraum": {
-  "von": "2026-12-21",
-  "bis": "2026-12-31",
+  "von": "2026-12-22",
+  "bis": "2027-01-01",
   "tage_angefragt": 10
  },
  "lesehinweise": {
@@ -12919,16 +12919,16 @@
   },
   {
    "datum": "2026-12-31",
-   "schritte": 1074,
-   "distanz_m": 880,
-   "kalorien_gesamt": 1189.0,
-   "kalorien_aktiv": 10.0,
-   "kalorien_grundumsatz": 1179.0,
+   "schritte": 3836,
+   "distanz_m": 3142,
+   "kalorien_gesamt": 2134.0,
+   "kalorien_aktiv": 75.0,
+   "kalorien_grundumsatz": 2059.0,
    "ruhepuls": 54,
    "hf_min": 51,
-   "hf_max": 95,
-   "stress_schnitt": 25,
-   "stress_max": 82,
+   "hf_max": 109,
+   "stress_schnitt": 34,
+   "stress_max": 92,
    "intensitaetsminuten_moderat": 0,
    "intensitaetsminuten_hoch": 0,
    "spo2_schnitt": null,
@@ -12936,9 +12936,9 @@
    "schlafdauer_geraet_min": 326,
    "atemfrequenz_schnitt": 14.0,
    "bodybattery_hoch": 68,
-   "bodybattery_tief": 19,
+   "bodybattery_tief": 11,
    "bodybattery_geladen": 50,
-   "bodybattery_verbraucht": 22,
+   "bodybattery_verbraucht": 59,
    "bodybattery_beim_aufwachen": 63,
    "gewicht_kg": null,
    "vo2max_laufen": null,
@@ -12969,9 +12969,66 @@
     "basis_hoch": 48
    },
    "trainingsbereitschaft": {
-    "punkte": 45,
-    "stufe": "LOW",
-    "hinweis": "RECOVERY_IN_PROGRESS"
+    "punkte": 50,
+    "stufe": "MODERATE",
+    "hinweis": "BOOSTED_BY_GOOD_SLEEP"
+   }
+  },
+  {
+   "datum": "2027-01-01",
+   "schritte": 783,
+   "distanz_m": 641,
+   "kalorien_gesamt": 1157.0,
+   "kalorien_aktiv": 16.0,
+   "kalorien_grundumsatz": 1141.0,
+   "ruhepuls": 60,
+   "hf_min": 55,
+   "hf_max": 100,
+   "stress_schnitt": 59,
+   "stress_max": 90,
+   "intensitaetsminuten_moderat": 0,
+   "intensitaetsminuten_hoch": 0,
+   "spo2_schnitt": null,
+   "spo2_tiefst": null,
+   "schlafdauer_geraet_min": 388,
+   "atemfrequenz_schnitt": 15.0,
+   "bodybattery_hoch": 13,
+   "bodybattery_tief": 5,
+   "bodybattery_geladen": 8,
+   "bodybattery_verbraucht": 6,
+   "bodybattery_beim_aufwachen": 12,
+   "gewicht_kg": null,
+   "vo2max_laufen": null,
+   "vo2max_rad": null,
+   "fitnessalter": null,
+   "schlaf": {
+    "nacht_von": "2027-01-01 05:49",
+    "nacht_bis": "2027-01-01 12:17",
+    "gesamt_min": 250,
+    "tief_min": 58,
+    "leicht_min": 187,
+    "rem_min": 5,
+    "wach_min": 138,
+    "score": 29,
+    "bewertung": "POOR",
+    "schlafstress": 68.0,
+    "aufwachvorgaenge": 7,
+    "atemfrequenz": 17.0,
+    "rueckmeldung": "NEGATIVE_SHORT_AND_POOR_QUALITY",
+    "einordnung": "NONE",
+    "ruhepuls_nacht": 60
+   },
+   "hrv": {
+    "letzte_nacht": 22,
+    "woche_schnitt": 30,
+    "status": "BALANCED",
+    "basis_tief": 23,
+    "basis_hoch": 47
+   },
+   "trainingsbereitschaft": {
+    "punkte": 12,
+    "stufe": "POOR",
+    "hinweis": "TIME_TO_RECHARGE"
    }
   }
  ],
@@ -15297,9 +15354,9 @@
  "login_weg": "Token",
  "token_erneuert": true,
  "anzahl": {
-  "tage": 234,
+  "tage": 235,
   "aktivitaeten": 130,
   "gewichtsmessungen": 15
  },
- "laufzeit_sek": 31
+ "laufzeit_sek": 32
 }
